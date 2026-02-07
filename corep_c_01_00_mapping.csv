@@ -1,0 +1,100 @@
+Template,Row,Column,Label
+C 01.00,010,010,OWN FUNDS
+C 01.00,015,010,TIER 1 CAPITAL
+C 01.00,020,010,COMMON EQUITY TIER 1 CAPITAL
+C 01.00,030,010,Capital instruments eligible as CET1 Capital
+C 01.00,040,010,Paid up capital instruments 
+C 01.00,050,010,Memorandum item: Capital instruments not eligible
+C 01.00,060,010,Share premium
+C 01.00,070,010,(-) Own CET1 instruments
+C 01.00,080,010,(-) Direct holdings of CET1 instruments
+C 01.00,090,010,(-) Indirect holdings of CET1 instruments
+C 01.00,091,010,(-) Synthetic holdings of CET1 instruments
+C 01.00,092,010,(-) Actual or contingent obligations to purchase own CET1 instruments
+C 01.00,130,010,Retained earnings
+C 01.00,140,010,Previous years retained earnings
+C 01.00,150,010,Profit or loss eligible
+C 01.00,160,010,Profit or loss attributable to owners of the parent
+C 01.00,170,010,(-) Part of interim or year-end profit not eligible
+C 01.00,180,010,Accumulated other comprehensive income
+C 01.00,200,010,Other reserves
+C 01.00,210,010,Funds for general banking risk
+C 01.00,220,010,Transitional adjustments due to grandfathered CET1 Capital instruments
+C 01.00,230,010,Minority interest given recognition in CET1 capital
+C 01.00,240,010,Transitional adjustments due to additional minority interests
+C 01.00,250,010,Adjustments to CET1 due to prudential filters
+C 01.00,260,010,(-) Increases  in equity resulting from securitised assets
+C 01.00,270,010,Cash flow hedge reserve
+C 01.00,280,010,Cumulative gains and losses due to changes in own credit risk on fair valued liabilities
+C 01.00,285,010,Fair value gains and losses arising from the institution's own credit risk related to derivative liabilities
+C 01.00,290,010,(-) Value adjustments due to the requirements for prudent valuation
+C 01.00,300,010,(-) Goodwill
+C 01.00,310,010,(-) Goodwill accounted for as intangible asset
+C 01.00,320,010,(-) Goodwill included in the valuation of significant investments
+C 01.00,330,010,Deferred tax liabilities associated to goodwill
+C 01.00,340,010,(-) Other intangible assets
+C 01.00,350,010,(-) Other intangible assets gross amount
+C 01.00,360,010,Deferred tax liabilities associated to other intangible assets
+C 01.00,370,010,(-) Deferred tax assets that rely on future profitability and do not arise from temporary differences net of associated tax liabilities
+C 01.00,380,010,(-) IRB shortfall of credit risk adjustments to expected losses
+C 01.00,390,010,(-)Defined benefit pension fund assets
+C 01.00,400,010,(-)Defined benefit pension fund assets gross amount
+C 01.00,410,010,Deferred tax liabilities associated to defined benefit pension fund assets
+C 01.00,420,010,Defined benefit pension fund assets which the institution has an unrestricted ability to use
+C 01.00,430,010,(-) Reciprocal cross holdings in CET1 Capital
+C 01.00,440,010,(-) Excess of deduction from AT1 items over AT1 Capital 
+C 01.00,450,010,(-) Qualifying holdings outside the financial sector which can alternatively be subject to a 1.250% risk weight
+C 01.00,460,010,(-) Securitisation positions which can alternatively be subject to a 1.250% risk weight
+C 01.00,470,010,(-) Free deliveries which can alternatively be subject to a 1.250% risk weight
+C 01.00,471,010,"(-) Positions in a basket for which an institution cannot determine the risk weight under the IRB approach, and can alternatively be subject to a 1.250% risk weight"
+C 01.00,472,010,(-) Equity exposures under an internal models approach which can alternatively be subject to a 1.250% risk weight
+C 01.00,480,010,(-) CET1 instruments of financial sector entites where the institution does not have a significant investment
+C 01.00,490,010,(-) Deductible deferred tax assets that rely on future profitability and arise from temporary differences
+C 01.00,500,010,(-) CET1 instruments of financial sector entities where the institution has a significant investment
+C 01.00,510,010,(-) Amount exceeding the 17.65% threshold
+C 01.00,520,010,Other transitional adjustments to CET1 Capital
+C 01.00,524,010,(-) Additional deductions of CET1 Capital due to Article 3 CRR
+C 01.00,529,010,CET1 capital elements or deductions - other
+C 01.00,530,010,ADDITIONAL TIER 1 CAPITAL
+C 01.00,540,010,Capital instruments eligible as AT1 Capital
+C 01.00,550,010,Paid up capital instruments
+C 01.00,560,010,Memorandum item: Capital instruments not eligible
+C 01.00,570,010,Share premium
+C 01.00,580,010,(-) Own AT1 instruments
+C 01.00,590,010,(-) Direct holdings of AT1 instruments
+C 01.00,620,010,(-) Indirect holdings of AT1 instruments
+C 01.00,621,010,(-) Synthetic holdings of AT1 instruments
+C 01.00,622,010,(-) Actual or contingent obligations to purchase own AT1 instruments
+C 01.00,660,010,Transitional adjustments due to grandfathered AT1 Capital instruments
+C 01.00,670,010,Instruments issued by subsidiaries that are given recognition in AT1 Capital
+C 01.00,680,010,Transitional adjustments due to additional recognition in AT1 Capital of instruments issued by subsidiaries
+C 01.00,690,010,(-) Reciprocal cross holdings in AT1 Capital
+C 01.00,700,010,(-) AT1 instruments of financial sector entities where the institution does not have a significant investment
+C 01.00,710,010,(-) AT1 instruments of financial sector entities where the institution has a significant investment
+C 01.00,720,010,(-) Excess of deduction from T2 items over T2 Capital
+C 01.00,730,010,Other transitional adjustments to AT1 Capital
+C 01.00,740,010,Excess of deduction from AT1 items over AT1 Capital (deducted in CET1)
+C 01.00,744,010,(-) Additional deductions of AT1 Capital due to Article 3 CRR
+C 01.00,748,010,AT1 capital elements or deductions - other
+C 01.00,750,010,TIER 2 CAPITAL
+C 01.00,760,010,Capital instruments and subordinated loans eligible as T2 Capital
+C 01.00,770,010,Paid up capital instruments  and subordinated loans 
+C 01.00,780,010,Memorandum item: Capital instruments and subordinated loans not eligible
+C 01.00,790,010,Share premium
+C 01.00,800,010,(-) Own T2 instruments
+C 01.00,810,010,(-) Direct holdings of T2 instruments
+C 01.00,840,010,(-) Indirect holdings of T2 instruments
+C 01.00,841,010,(-) Synthetic holdings of T2 instruments
+C 01.00,842,010,(-) Actual or contingent obligations to purchase own T2 instruments
+C 01.00,880,010,Transitional adjustments due to grandfathered T2 Capital instruments and subordinated loans 
+C 01.00,890,010,Instruments issued by subsidiaries that are given recognition in T2 Capital
+C 01.00,900,010,Transitional adjustments due to additional recognition in T2 Capital of instruments issued by subsidiaries
+C 01.00,910,010,IRB Excess of provisions over expected losses eligible
+C 01.00,920,010,SA General credit risk adjustments
+C 01.00,930,010,(-) Reciprocal cross holdings in T2 Capital
+C 01.00,940,010,(-) T2 instruments of financial sector entities where the institution does not have a significant investment
+C 01.00,950,010,(-) T2 instruments of financial sector entities where the institution has a significant investment
+C 01.00,960,010,Other transitional adjustments to T2 Capital
+C 01.00,970,010,Excess of deduction from T2 items over T2 Capital (deducted in AT1)
+C 01.00,974,010,(-) Additional deductions of T2 Capital due to Article 3 CRR
+C 01.00,978,010,T2 capital elements or deductions - other
